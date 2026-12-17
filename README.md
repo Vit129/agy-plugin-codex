@@ -1,13 +1,13 @@
 # agy-plugin-codex
 
 > [!WARNING]
-> **Deprecated.** This repository is no longer developed. The Codex plugin now ships from [`agy-plugin-cc`](https://github.com/Vit129/agy-plugin-cc), which serves both Claude Code and Codex from one plugin tree and includes everything here plus newer features (`handoff`, `--tier`, usage tracking, image/research/scrape/design-review).
+> **Deprecated.** This repository is no longer developed. The Codex plugin now ships from [`agent-bridge`](https://github.com/Vit129/agent-bridge), which serves both Claude Code and Codex from one plugin tree and includes everything here plus newer features (`handoff`, `--tier`, usage tracking, image/research/scrape/design-review).
 >
 > To switch in Codex: remove the `agy@agy-plugin-codex` plugin, then
 >
 > ```text
-> codex plugin marketplace add Vit129/agy-plugin-cc
-> codex plugin add agy@agy-plugin-cc
+> codex plugin marketplace add Vit129/agent-bridge
+> codex plugin add agy@agent-bridge
 > ```
 >
 > and start a new Codex session. `$agy ...` commands stay the same. The last release here is v1.5.3.
@@ -16,7 +16,7 @@
 
 A Codex plugin that integrates **Google's Antigravity (agy) CLI** and **Antigravity IDE** developer tools into Codex CLI.
 
-This is the Codex-native counterpart to [`agy-plugin-cc`](https://github.com/Vit129/agy-plugin-cc). It follows the same Codex marketplace pattern used by reverse Claude/Codex plugins, optimizing workflows for **Google Antigravity** systems:
+This is the Codex-native counterpart to [`agent-bridge`](https://github.com/Vit129/agent-bridge). It follows the same Codex marketplace pattern used by reverse Claude/Codex plugins, optimizing workflows for **Google Antigravity** systems:
 
 - repo-local marketplace metadata at `.agents/plugins/marketplace.json`
 - nested installable plugin at `plugins/agy`
